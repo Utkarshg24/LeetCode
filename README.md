@@ -9,6 +9,7 @@ Solutions Of leetcode problems.
 | [0001-two-sum](https://github.com/Utkarshg24/LeetCode/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/Utkarshg24/LeetCode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Utkarshg24/LeetCode/tree/master/0268-missing-number) |
+| [0283-move-zeroes](https://github.com/Utkarshg24/LeetCode/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/Utkarshg24/LeetCode/tree/master/0485-max-consecutive-ones) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Utkarshg24/LeetCode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1480-running-sum-of-1d-array](https://github.com/Utkarshg24/LeetCode/tree/master/1480-running-sum-of-1d-array) |
@@ -59,4 +60,8 @@ Solutions Of leetcode problems.
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Utkarshg24/LeetCode/tree/master/0268-missing-number) |
+## Two Pointers
+|  |
+| ------- |
+| [0283-move-zeroes](https://github.com/Utkarshg24/LeetCode/tree/master/0283-move-zeroes) |
 <!---LeetCode Topics End-->
