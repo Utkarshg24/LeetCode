@@ -7,6 +7,7 @@ Solutions Of leetcode problems.
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Utkarshg24/LeetCode/tree/master/0001-two-sum) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Utkarshg24/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0217-contains-duplicate](https://github.com/Utkarshg24/LeetCode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Utkarshg24/LeetCode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Utkarshg24/LeetCode/tree/master/0283-move-zeroes) |
@@ -63,5 +64,6 @@ Solutions Of leetcode problems.
 ## Two Pointers
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Utkarshg24/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0283-move-zeroes](https://github.com/Utkarshg24/LeetCode/tree/master/0283-move-zeroes) |
 <!---LeetCode Topics End-->
