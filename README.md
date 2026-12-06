@@ -9,6 +9,7 @@ Solutions Of leetcode problems.
 | [0001-two-sum](https://github.com/Utkarshg24/LeetCode/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Utkarshg24/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Utkarshg24/LeetCode/tree/master/0027-remove-element) |
+| [0169-majority-element](https://github.com/Utkarshg24/LeetCode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Utkarshg24/LeetCode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Utkarshg24/LeetCode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Utkarshg24/LeetCode/tree/master/0283-move-zeroes) |
@@ -23,6 +24,7 @@ Solutions Of leetcode problems.
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Utkarshg24/LeetCode/tree/master/0001-two-sum) |
+| [0169-majority-element](https://github.com/Utkarshg24/LeetCode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Utkarshg24/LeetCode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Utkarshg24/LeetCode/tree/master/0268-missing-number) |
 | [1512-number-of-good-pairs](https://github.com/Utkarshg24/LeetCode/tree/master/1512-number-of-good-pairs) |
@@ -43,6 +45,7 @@ Solutions Of leetcode problems.
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Utkarshg24/LeetCode/tree/master/0169-majority-element) |
 | [1512-number-of-good-pairs](https://github.com/Utkarshg24/LeetCode/tree/master/1512-number-of-good-pairs) |
 ## Simulation
 |  |
@@ -52,6 +55,7 @@ Solutions Of leetcode problems.
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Utkarshg24/LeetCode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Utkarshg24/LeetCode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Utkarshg24/LeetCode/tree/master/0268-missing-number) |
 ## Binary Search
@@ -68,4 +72,12 @@ Solutions Of leetcode problems.
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Utkarshg24/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Utkarshg24/LeetCode/tree/master/0027-remove-element) |
 | [0283-move-zeroes](https://github.com/Utkarshg24/LeetCode/tree/master/0283-move-zeroes) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Utkarshg24/LeetCode/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Utkarshg24/LeetCode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
