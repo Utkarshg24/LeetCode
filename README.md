@@ -16,6 +16,7 @@ Solutions Of leetcode problems.
 | [0217-contains-duplicate](https://github.com/Utkarshg24/LeetCode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Utkarshg24/LeetCode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Utkarshg24/LeetCode/tree/master/0283-move-zeroes) |
+| [0414-third-maximum-number](https://github.com/Utkarshg24/LeetCode/tree/master/0414-third-maximum-number) |
 | [0485-max-consecutive-ones](https://github.com/Utkarshg24/LeetCode/tree/master/0485-max-consecutive-ones) |
 | [0724-find-pivot-index](https://github.com/Utkarshg24/LeetCode/tree/master/0724-find-pivot-index) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Utkarshg24/LeetCode/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -64,6 +65,7 @@ Solutions Of leetcode problems.
 | [0169-majority-element](https://github.com/Utkarshg24/LeetCode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Utkarshg24/LeetCode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Utkarshg24/LeetCode/tree/master/0268-missing-number) |
+| [0414-third-maximum-number](https://github.com/Utkarshg24/LeetCode/tree/master/0414-third-maximum-number) |
 ## Binary Search
 |  |
 | ------- |
