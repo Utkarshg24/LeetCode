@@ -87,6 +87,7 @@ Solutions Of leetcode problems.
 | [0344-reverse-string](https://github.com/Utkarshg24/LeetCode/tree/master/0344-reverse-string) |
 | [0541-reverse-string-ii](https://github.com/Utkarshg24/LeetCode/tree/master/0541-reverse-string-ii) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Utkarshg24/LeetCode/tree/master/0557-reverse-words-in-a-string-iii) |
+| [1768-merge-strings-alternately](https://github.com/Utkarshg24/LeetCode/tree/master/1768-merge-strings-alternately) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -108,6 +109,7 @@ Solutions Of leetcode problems.
 | [0344-reverse-string](https://github.com/Utkarshg24/LeetCode/tree/master/0344-reverse-string) |
 | [0541-reverse-string-ii](https://github.com/Utkarshg24/LeetCode/tree/master/0541-reverse-string-ii) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Utkarshg24/LeetCode/tree/master/0557-reverse-words-in-a-string-iii) |
+| [1768-merge-strings-alternately](https://github.com/Utkarshg24/LeetCode/tree/master/1768-merge-strings-alternately) |
 ## String Matching
 |  |
 | ------- |
