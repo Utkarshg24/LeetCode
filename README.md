@@ -18,6 +18,7 @@ Solutions Of leetcode problems.
 | [0283-move-zeroes](https://github.com/Utkarshg24/LeetCode/tree/master/0283-move-zeroes) |
 | [0414-third-maximum-number](https://github.com/Utkarshg24/LeetCode/tree/master/0414-third-maximum-number) |
 | [0485-max-consecutive-ones](https://github.com/Utkarshg24/LeetCode/tree/master/0485-max-consecutive-ones) |
+| [0704-binary-search](https://github.com/Utkarshg24/LeetCode/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/Utkarshg24/LeetCode/tree/master/0724-find-pivot-index) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Utkarshg24/LeetCode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1480-running-sum-of-1d-array](https://github.com/Utkarshg24/LeetCode/tree/master/1480-running-sum-of-1d-array) |
@@ -77,6 +78,7 @@ Solutions Of leetcode problems.
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Utkarshg24/LeetCode/tree/master/0268-missing-number) |
+| [0704-binary-search](https://github.com/Utkarshg24/LeetCode/tree/master/0704-binary-search) |
 ## Bit Manipulation
 |  |
 | ------- |
