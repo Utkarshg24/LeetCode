@@ -51,6 +51,7 @@ Solutions Of leetcode problems.
 ## Math
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/Utkarshg24/LeetCode/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/Utkarshg24/LeetCode/tree/master/0268-missing-number) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Utkarshg24/LeetCode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1512-number-of-good-pairs](https://github.com/Utkarshg24/LeetCode/tree/master/1512-number-of-good-pairs) |
@@ -79,6 +80,7 @@ Solutions Of leetcode problems.
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/Utkarshg24/LeetCode/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/Utkarshg24/LeetCode/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/Utkarshg24/LeetCode/tree/master/0268-missing-number) |
 | [0374-guess-number-higher-or-lower](https://github.com/Utkarshg24/LeetCode/tree/master/0374-guess-number-higher-or-lower) |
 | [0704-binary-search](https://github.com/Utkarshg24/LeetCode/tree/master/0704-binary-search) |
@@ -150,4 +152,8 @@ Solutions Of leetcode problems.
 |  |
 | ------- |
 | [0374-guess-number-higher-or-lower](https://github.com/Utkarshg24/LeetCode/tree/master/0374-guess-number-higher-or-lower) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/Utkarshg24/LeetCode/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
