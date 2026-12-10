@@ -83,6 +83,7 @@ Solutions Of leetcode problems.
 | [0035-search-insert-position](https://github.com/Utkarshg24/LeetCode/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/Utkarshg24/LeetCode/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/Utkarshg24/LeetCode/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/Utkarshg24/LeetCode/tree/master/0278-first-bad-version) |
 | [0367-valid-perfect-square](https://github.com/Utkarshg24/LeetCode/tree/master/0367-valid-perfect-square) |
 | [0374-guess-number-higher-or-lower](https://github.com/Utkarshg24/LeetCode/tree/master/0374-guess-number-higher-or-lower) |
 | [0704-binary-search](https://github.com/Utkarshg24/LeetCode/tree/master/0704-binary-search) |
@@ -153,6 +154,7 @@ Solutions Of leetcode problems.
 ## Interactive
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/Utkarshg24/LeetCode/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/Utkarshg24/LeetCode/tree/master/0374-guess-number-higher-or-lower) |
 ## Newton's Method
 |  |
