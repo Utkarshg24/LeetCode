@@ -170,4 +170,8 @@ Solutions Of leetcode problems.
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/Utkarshg24/LeetCode/tree/master/0069-sqrtx) |
+## Linked List
+|  |
+| ------- |
+| [0083-remove-duplicates-from-sorted-list](https://github.com/Utkarshg24/LeetCode/tree/master/0083-remove-duplicates-from-sorted-list) |
 <!---LeetCode Topics End-->
