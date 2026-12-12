@@ -62,6 +62,7 @@ Solutions Of leetcode problems.
 | [0069-sqrtx](https://github.com/Utkarshg24/LeetCode/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/Utkarshg24/LeetCode/tree/master/0268-missing-number) |
 | [0367-valid-perfect-square](https://github.com/Utkarshg24/LeetCode/tree/master/0367-valid-perfect-square) |
+| [0412-fizz-buzz](https://github.com/Utkarshg24/LeetCode/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/Utkarshg24/LeetCode/tree/master/0415-add-strings) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Utkarshg24/LeetCode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1512-number-of-good-pairs](https://github.com/Utkarshg24/LeetCode/tree/master/1512-number-of-good-pairs) |
@@ -75,6 +76,7 @@ Solutions Of leetcode problems.
 ## Simulation
 |  |
 | ------- |
+| [0412-fizz-buzz](https://github.com/Utkarshg24/LeetCode/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/Utkarshg24/LeetCode/tree/master/0415-add-strings) |
 | [1920-build-array-from-permutation](https://github.com/Utkarshg24/LeetCode/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/Utkarshg24/LeetCode/tree/master/1929-concatenation-of-array) |
@@ -149,6 +151,7 @@ Solutions Of leetcode problems.
 | [0344-reverse-string](https://github.com/Utkarshg24/LeetCode/tree/master/0344-reverse-string) |
 | [0383-ransom-note](https://github.com/Utkarshg24/LeetCode/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Utkarshg24/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
+| [0412-fizz-buzz](https://github.com/Utkarshg24/LeetCode/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/Utkarshg24/LeetCode/tree/master/0415-add-strings) |
 | [0541-reverse-string-ii](https://github.com/Utkarshg24/LeetCode/tree/master/0541-reverse-string-ii) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Utkarshg24/LeetCode/tree/master/0557-reverse-words-in-a-string-iii) |
