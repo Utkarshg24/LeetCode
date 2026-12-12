@@ -60,6 +60,7 @@ Solutions Of leetcode problems.
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/Utkarshg24/LeetCode/tree/master/0069-sqrtx) |
+| [0231-power-of-two](https://github.com/Utkarshg24/LeetCode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Utkarshg24/LeetCode/tree/master/0268-missing-number) |
 | [0367-valid-perfect-square](https://github.com/Utkarshg24/LeetCode/tree/master/0367-valid-perfect-square) |
 | [0412-fizz-buzz](https://github.com/Utkarshg24/LeetCode/tree/master/0412-fizz-buzz) |
@@ -110,6 +111,7 @@ Solutions Of leetcode problems.
 |  |
 | ------- |
 | [0136-single-number](https://github.com/Utkarshg24/LeetCode/tree/master/0136-single-number) |
+| [0231-power-of-two](https://github.com/Utkarshg24/LeetCode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Utkarshg24/LeetCode/tree/master/0268-missing-number) |
 ## Two Pointers
 |  |
@@ -197,4 +199,8 @@ Solutions Of leetcode problems.
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Utkarshg24/LeetCode/tree/master/0075-sort-colors) |
+## Recursion
+|  |
+| ------- |
+| [0231-power-of-two](https://github.com/Utkarshg24/LeetCode/tree/master/0231-power-of-two) |
 <!---LeetCode Topics End-->
