@@ -1,40 +1,40 @@
 class Solution {
 public:
     bool backspaceCompare(string s, string t) {
-        int i=0,j=0;
-        while(i<s.size()){
-            if(s[i]=='#'){
-                if(i>0 ){
-                    s.erase(i-1,2);
+        int i = s.size() - 1;
+        int s1 = 0, s2 = 0;
+        int j = t.size() - 1;
+        while (i >= 0 || j >= 0) {
+            while (i >= 0) {
+                if (s[i] == '#') {
+                    s1++;
                     i--;
-                }
-                else{
-                    s.erase(i,1);
+                } else if (s1 > 0) {
+                    i--, s1--;
+                } else {
+                    break;
                 }
             }
-            else{
-                i++;
-            }
-        }
-        while(j<t.size()){
-            if(t[j]=='#'){
-                if(j>0){
-                    t.erase(j-1,2);
+            while (j >= 0) {
+                if (t[j] == '#') {
+                    s2++;
                     j--;
-                }
-                else{
-                    t.erase(j,1);
+                } else if (s2 > 0) {
+                    j--, s2--;
+                } else {
+                    break;
                 }
             }
-            else{
-                j++;
+            if(i>=0 != j>=0){
+                return false;
             }
+            if(i>=0 && j>=0 && s[i]!=t[j]){
+                return false;
+            }
+            i--,j--;
         }
-        if(s==t){
-            return true;
-        }
-        else{
-            return false;
-        }
+
+        
+    return true;
     }
 };
