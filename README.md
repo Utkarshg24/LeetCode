@@ -83,6 +83,7 @@ Solutions Of leetcode problems.
 | ------- |
 | [0412-fizz-buzz](https://github.com/Utkarshg24/LeetCode/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/Utkarshg24/LeetCode/tree/master/0415-add-strings) |
+| [0844-backspace-string-compare](https://github.com/Utkarshg24/LeetCode/tree/master/0844-backspace-string-compare) |
 | [1920-build-array-from-permutation](https://github.com/Utkarshg24/LeetCode/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/Utkarshg24/LeetCode/tree/master/1929-concatenation-of-array) |
 ## Sorting
@@ -137,6 +138,7 @@ Solutions Of leetcode problems.
 | [0344-reverse-string](https://github.com/Utkarshg24/LeetCode/tree/master/0344-reverse-string) |
 | [0541-reverse-string-ii](https://github.com/Utkarshg24/LeetCode/tree/master/0541-reverse-string-ii) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Utkarshg24/LeetCode/tree/master/0557-reverse-words-in-a-string-iii) |
+| [0844-backspace-string-compare](https://github.com/Utkarshg24/LeetCode/tree/master/0844-backspace-string-compare) |
 | [0977-squares-of-a-sorted-array](https://github.com/Utkarshg24/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 | [1768-merge-strings-alternately](https://github.com/Utkarshg24/LeetCode/tree/master/1768-merge-strings-alternately) |
 ## Divide and Conquer
@@ -166,6 +168,7 @@ Solutions Of leetcode problems.
 | [0415-add-strings](https://github.com/Utkarshg24/LeetCode/tree/master/0415-add-strings) |
 | [0541-reverse-string-ii](https://github.com/Utkarshg24/LeetCode/tree/master/0541-reverse-string-ii) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Utkarshg24/LeetCode/tree/master/0557-reverse-words-in-a-string-iii) |
+| [0844-backspace-string-compare](https://github.com/Utkarshg24/LeetCode/tree/master/0844-backspace-string-compare) |
 | [1768-merge-strings-alternately](https://github.com/Utkarshg24/LeetCode/tree/master/1768-merge-strings-alternately) |
 ## String Matching
 |  |
@@ -218,4 +221,8 @@ Solutions Of leetcode problems.
 |  |
 | ------- |
 | [0713-subarray-product-less-than-k](https://github.com/Utkarshg24/LeetCode/tree/master/0713-subarray-product-less-than-k) |
+## Stack
+|  |
+| ------- |
+| [0844-backspace-string-compare](https://github.com/Utkarshg24/LeetCode/tree/master/0844-backspace-string-compare) |
 <!---LeetCode Topics End-->
