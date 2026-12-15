@@ -22,6 +22,7 @@ Solutions Of leetcode problems.
 | [0162-find-peak-element](https://github.com/Utkarshg24/LeetCode/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Utkarshg24/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/Utkarshg24/LeetCode/tree/master/0169-majority-element) |
+| [0209-minimum-size-subarray-sum](https://github.com/Utkarshg24/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/Utkarshg24/LeetCode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Utkarshg24/LeetCode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Utkarshg24/LeetCode/tree/master/0283-move-zeroes) |
@@ -53,6 +54,7 @@ Solutions Of leetcode problems.
 ## Prefix Sum
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/Utkarshg24/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
 | [0713-subarray-product-less-than-k](https://github.com/Utkarshg24/LeetCode/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/Utkarshg24/LeetCode/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/Utkarshg24/LeetCode/tree/master/1480-running-sum-of-1d-array) |
@@ -110,6 +112,7 @@ Solutions Of leetcode problems.
 | [0074-search-a-2d-matrix](https://github.com/Utkarshg24/LeetCode/tree/master/0074-search-a-2d-matrix) |
 | [0162-find-peak-element](https://github.com/Utkarshg24/LeetCode/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Utkarshg24/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0209-minimum-size-subarray-sum](https://github.com/Utkarshg24/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/Utkarshg24/LeetCode/tree/master/0268-missing-number) |
 | [0278-first-bad-version](https://github.com/Utkarshg24/LeetCode/tree/master/0278-first-bad-version) |
 | [0367-valid-perfect-square](https://github.com/Utkarshg24/LeetCode/tree/master/0367-valid-perfect-square) |
@@ -223,6 +226,7 @@ Solutions Of leetcode problems.
 ## Sliding Window
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/Utkarshg24/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
 | [0713-subarray-product-less-than-k](https://github.com/Utkarshg24/LeetCode/tree/master/0713-subarray-product-less-than-k) |
 ## Stack
 |  |
