@@ -34,6 +34,7 @@ Solutions Of leetcode problems.
 | [0704-binary-search](https://github.com/Utkarshg24/LeetCode/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/Utkarshg24/LeetCode/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/Utkarshg24/LeetCode/tree/master/0724-find-pivot-index) |
+| [0904-fruit-into-baskets](https://github.com/Utkarshg24/LeetCode/tree/master/0904-fruit-into-baskets) |
 | [0905-sort-array-by-parity](https://github.com/Utkarshg24/LeetCode/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/Utkarshg24/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Utkarshg24/LeetCode/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -56,6 +57,7 @@ Solutions Of leetcode problems.
 | [0350-intersection-of-two-arrays-ii](https://github.com/Utkarshg24/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0383-ransom-note](https://github.com/Utkarshg24/LeetCode/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Utkarshg24/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
+| [0904-fruit-into-baskets](https://github.com/Utkarshg24/LeetCode/tree/master/0904-fruit-into-baskets) |
 | [1512-number-of-good-pairs](https://github.com/Utkarshg24/LeetCode/tree/master/1512-number-of-good-pairs) |
 ## Prefix Sum
 |  |
@@ -247,6 +249,7 @@ Solutions Of leetcode problems.
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Utkarshg24/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
 | [0713-subarray-product-less-than-k](https://github.com/Utkarshg24/LeetCode/tree/master/0713-subarray-product-less-than-k) |
+| [0904-fruit-into-baskets](https://github.com/Utkarshg24/LeetCode/tree/master/0904-fruit-into-baskets) |
 ## Stack
 |  |
 | ------- |
