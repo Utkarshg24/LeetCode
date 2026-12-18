@@ -31,6 +31,7 @@ Solutions Of leetcode problems.
 | [0350-intersection-of-two-arrays-ii](https://github.com/Utkarshg24/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0414-third-maximum-number](https://github.com/Utkarshg24/LeetCode/tree/master/0414-third-maximum-number) |
 | [0485-max-consecutive-ones](https://github.com/Utkarshg24/LeetCode/tree/master/0485-max-consecutive-ones) |
+| [0645-set-mismatch](https://github.com/Utkarshg24/LeetCode/tree/master/0645-set-mismatch) |
 | [0704-binary-search](https://github.com/Utkarshg24/LeetCode/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/Utkarshg24/LeetCode/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/Utkarshg24/LeetCode/tree/master/0724-find-pivot-index) |
@@ -61,6 +62,7 @@ Solutions Of leetcode problems.
 | [0383-ransom-note](https://github.com/Utkarshg24/LeetCode/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Utkarshg24/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/Utkarshg24/LeetCode/tree/master/0424-longest-repeating-character-replacement) |
+| [0645-set-mismatch](https://github.com/Utkarshg24/LeetCode/tree/master/0645-set-mismatch) |
 | [0904-fruit-into-baskets](https://github.com/Utkarshg24/LeetCode/tree/master/0904-fruit-into-baskets) |
 | [1512-number-of-good-pairs](https://github.com/Utkarshg24/LeetCode/tree/master/1512-number-of-good-pairs) |
 ## Prefix Sum
@@ -118,6 +120,7 @@ Solutions Of leetcode problems.
 | [0268-missing-number](https://github.com/Utkarshg24/LeetCode/tree/master/0268-missing-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Utkarshg24/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0414-third-maximum-number](https://github.com/Utkarshg24/LeetCode/tree/master/0414-third-maximum-number) |
+| [0645-set-mismatch](https://github.com/Utkarshg24/LeetCode/tree/master/0645-set-mismatch) |
 | [0905-sort-array-by-parity](https://github.com/Utkarshg24/LeetCode/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/Utkarshg24/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 ## Binary Search
@@ -144,6 +147,7 @@ Solutions Of leetcode problems.
 | [0136-single-number](https://github.com/Utkarshg24/LeetCode/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/Utkarshg24/LeetCode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Utkarshg24/LeetCode/tree/master/0268-missing-number) |
+| [0645-set-mismatch](https://github.com/Utkarshg24/LeetCode/tree/master/0645-set-mismatch) |
 ## Two Pointers
 |  |
 | ------- |
