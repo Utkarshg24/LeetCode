@@ -259,6 +259,7 @@ Solutions Of leetcode problems.
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Utkarshg24/LeetCode/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0141-linked-list-cycle](https://github.com/Utkarshg24/LeetCode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Utkarshg24/LeetCode/tree/master/0142-linked-list-cycle-ii) |
+| [0206-reverse-linked-list](https://github.com/Utkarshg24/LeetCode/tree/master/0206-reverse-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/Utkarshg24/LeetCode/tree/master/0876-middle-of-the-linked-list) |
 ## Quicksort
 |  |
@@ -272,6 +273,7 @@ Solutions Of leetcode problems.
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/Utkarshg24/LeetCode/tree/master/0021-merge-two-sorted-lists) |
+| [0206-reverse-linked-list](https://github.com/Utkarshg24/LeetCode/tree/master/0206-reverse-linked-list) |
 | [0231-power-of-two](https://github.com/Utkarshg24/LeetCode/tree/master/0231-power-of-two) |
 ## Sliding Window
 |  |
