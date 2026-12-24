@@ -43,6 +43,7 @@ Solutions Of leetcode problems.
 | [0905-sort-array-by-parity](https://github.com/Utkarshg24/LeetCode/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/Utkarshg24/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/Utkarshg24/LeetCode/tree/master/1004-max-consecutive-ones-iii) |
+| [1186-maximum-subarray-sum-with-one-deletion](https://github.com/Utkarshg24/LeetCode/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Utkarshg24/LeetCode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Utkarshg24/LeetCode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1470-shuffle-the-array](https://github.com/Utkarshg24/LeetCode/tree/master/1470-shuffle-the-array) |
@@ -211,6 +212,7 @@ Solutions Of leetcode problems.
 | [0053-maximum-subarray](https://github.com/Utkarshg24/LeetCode/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Utkarshg24/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/Utkarshg24/LeetCode/tree/master/0152-maximum-product-subarray) |
+| [1186-maximum-subarray-sum-with-one-deletion](https://github.com/Utkarshg24/LeetCode/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 ## String
 |  |
 | ------- |
