@@ -1,16 +1,16 @@
 class Solution {
 public:
     int pivotIndex(vector<int>& nums) {
-        int total=0,lsum=0,rsum=0;
-        for(int i=0;i<nums.size();i++){
-            total+=nums[i];
+        vector <int> dummy=nums;
+        for(int i=1;i<nums.size();i++){
+            dummy[i]+=dummy[i-1];
         }
+        int n=nums.size()-1;
         for(int i=0;i<nums.size();i++){
-            rsum=total-lsum-nums[i];
-            if(lsum==rsum){
+            int left=(i==0)?0:dummy[i-1];
+            if(left==dummy[n]-dummy[i]){
                 return i;
             }
-            lsum+=nums[i];
         }
         return -1;
     }
