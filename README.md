@@ -41,6 +41,7 @@ Solutions Of leetcode problems.
 | [0724-find-pivot-index](https://github.com/Utkarshg24/LeetCode/tree/master/0724-find-pivot-index) |
 | [0904-fruit-into-baskets](https://github.com/Utkarshg24/LeetCode/tree/master/0904-fruit-into-baskets) |
 | [0905-sort-array-by-parity](https://github.com/Utkarshg24/LeetCode/tree/master/0905-sort-array-by-parity) |
+| [0918-maximum-sum-circular-subarray](https://github.com/Utkarshg24/LeetCode/tree/master/0918-maximum-sum-circular-subarray) |
 | [0977-squares-of-a-sorted-array](https://github.com/Utkarshg24/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/Utkarshg24/LeetCode/tree/master/1004-max-consecutive-ones-iii) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/Utkarshg24/LeetCode/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
@@ -203,6 +204,7 @@ Solutions Of leetcode problems.
 | [0053-maximum-subarray](https://github.com/Utkarshg24/LeetCode/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/Utkarshg24/LeetCode/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Utkarshg24/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
+| [0918-maximum-sum-circular-subarray](https://github.com/Utkarshg24/LeetCode/tree/master/0918-maximum-sum-circular-subarray) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -213,6 +215,7 @@ Solutions Of leetcode problems.
 | [0053-maximum-subarray](https://github.com/Utkarshg24/LeetCode/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Utkarshg24/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/Utkarshg24/LeetCode/tree/master/0152-maximum-product-subarray) |
+| [0918-maximum-sum-circular-subarray](https://github.com/Utkarshg24/LeetCode/tree/master/0918-maximum-sum-circular-subarray) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/Utkarshg24/LeetCode/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Utkarshg24/LeetCode/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 ## String
@@ -258,6 +261,7 @@ Solutions Of leetcode problems.
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/Utkarshg24/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
+| [0918-maximum-sum-circular-subarray](https://github.com/Utkarshg24/LeetCode/tree/master/0918-maximum-sum-circular-subarray) |
 ## Interactive
 |  |
 | ------- |
@@ -336,4 +340,8 @@ Solutions Of leetcode problems.
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/Utkarshg24/LeetCode/tree/master/0287-find-the-duplicate-number) |
+## Monotonic Queue
+|  |
+| ------- |
+| [0918-maximum-sum-circular-subarray](https://github.com/Utkarshg24/LeetCode/tree/master/0918-maximum-sum-circular-subarray) |
 <!---LeetCode Topics End-->
