@@ -50,6 +50,7 @@ Solutions Of leetcode problems.
 | [1480-running-sum-of-1d-array](https://github.com/Utkarshg24/LeetCode/tree/master/1480-running-sum-of-1d-array) |
 | [1512-number-of-good-pairs](https://github.com/Utkarshg24/LeetCode/tree/master/1512-number-of-good-pairs) |
 | [1672-richest-customer-wealth](https://github.com/Utkarshg24/LeetCode/tree/master/1672-richest-customer-wealth) |
+| [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Utkarshg24/LeetCode/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [1920-build-array-from-permutation](https://github.com/Utkarshg24/LeetCode/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/Utkarshg24/LeetCode/tree/master/1929-concatenation-of-array) |
 ## Hash Table
@@ -213,6 +214,7 @@ Solutions Of leetcode problems.
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Utkarshg24/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/Utkarshg24/LeetCode/tree/master/0152-maximum-product-subarray) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/Utkarshg24/LeetCode/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
+| [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Utkarshg24/LeetCode/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 ## String
 |  |
 | ------- |
