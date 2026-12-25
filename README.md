@@ -15,6 +15,7 @@ Solutions Of leetcode problems.
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Utkarshg24/LeetCode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Utkarshg24/LeetCode/tree/master/0035-search-insert-position) |
 | [0053-maximum-subarray](https://github.com/Utkarshg24/LeetCode/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/Utkarshg24/LeetCode/tree/master/0055-jump-game) |
 | [0066-plus-one](https://github.com/Utkarshg24/LeetCode/tree/master/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/Utkarshg24/LeetCode/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/Utkarshg24/LeetCode/tree/master/0075-sort-colors) |
@@ -213,6 +214,7 @@ Solutions Of leetcode problems.
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Utkarshg24/LeetCode/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/Utkarshg24/LeetCode/tree/master/0055-jump-game) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Utkarshg24/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/Utkarshg24/LeetCode/tree/master/0152-maximum-product-subarray) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Utkarshg24/LeetCode/tree/master/0918-maximum-sum-circular-subarray) |
@@ -344,4 +346,8 @@ Solutions Of leetcode problems.
 |  |
 | ------- |
 | [0918-maximum-sum-circular-subarray](https://github.com/Utkarshg24/LeetCode/tree/master/0918-maximum-sum-circular-subarray) |
+## Greedy
+|  |
+| ------- |
+| [0055-jump-game](https://github.com/Utkarshg24/LeetCode/tree/master/0055-jump-game) |
 <!---LeetCode Topics End-->
