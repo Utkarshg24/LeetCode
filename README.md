@@ -101,6 +101,7 @@ Solutions Of leetcode problems.
 | ------- |
 | [0066-plus-one](https://github.com/Utkarshg24/LeetCode/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/Utkarshg24/LeetCode/tree/master/0069-sqrtx) |
+| [0172-factorial-trailing-zeroes](https://github.com/Utkarshg24/LeetCode/tree/master/0172-factorial-trailing-zeroes) |
 | [0189-rotate-array](https://github.com/Utkarshg24/LeetCode/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/Utkarshg24/LeetCode/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/Utkarshg24/LeetCode/tree/master/0231-power-of-two) |
