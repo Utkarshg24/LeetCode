@@ -103,6 +103,7 @@ Solutions Of leetcode problems.
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/Utkarshg24/LeetCode/tree/master/0009-palindrome-number) |
 | [0066-plus-one](https://github.com/Utkarshg24/LeetCode/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/Utkarshg24/LeetCode/tree/master/0069-sqrtx) |
 | [0172-factorial-trailing-zeroes](https://github.com/Utkarshg24/LeetCode/tree/master/0172-factorial-trailing-zeroes) |
