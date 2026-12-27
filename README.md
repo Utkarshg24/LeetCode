@@ -113,6 +113,7 @@ Solutions Of leetcode problems.
 | [0415-add-strings](https://github.com/Utkarshg24/LeetCode/tree/master/0415-add-strings) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Utkarshg24/LeetCode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1512-number-of-good-pairs](https://github.com/Utkarshg24/LeetCode/tree/master/1512-number-of-good-pairs) |
+| [3894-traffic-signal-color](https://github.com/Utkarshg24/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Counting
 |  |
 | ------- |
@@ -129,6 +130,7 @@ Solutions Of leetcode problems.
 | [1920-build-array-from-permutation](https://github.com/Utkarshg24/LeetCode/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/Utkarshg24/LeetCode/tree/master/1929-concatenation-of-array) |
 | [3842-toggle-light-bulbs](https://github.com/Utkarshg24/LeetCode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Utkarshg24/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Sorting
 |  |
 | ------- |
@@ -255,6 +257,7 @@ Solutions Of leetcode problems.
 | [0567-permutation-in-string](https://github.com/Utkarshg24/LeetCode/tree/master/0567-permutation-in-string) |
 | [0844-backspace-string-compare](https://github.com/Utkarshg24/LeetCode/tree/master/0844-backspace-string-compare) |
 | [1768-merge-strings-alternately](https://github.com/Utkarshg24/LeetCode/tree/master/1768-merge-strings-alternately) |
+| [3894-traffic-signal-color](https://github.com/Utkarshg24/LeetCode/tree/master/3894-traffic-signal-color) |
 ## String Matching
 |  |
 | ------- |
