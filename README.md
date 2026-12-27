@@ -21,6 +21,7 @@ Solutions Of leetcode problems.
 | [0075-sort-colors](https://github.com/Utkarshg24/LeetCode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Utkarshg24/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Utkarshg24/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0128-longest-consecutive-sequence](https://github.com/Utkarshg24/LeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/Utkarshg24/LeetCode/tree/master/0136-single-number) |
 | [0152-maximum-product-subarray](https://github.com/Utkarshg24/LeetCode/tree/master/0152-maximum-product-subarray) |
 | [0162-find-peak-element](https://github.com/Utkarshg24/LeetCode/tree/master/0162-find-peak-element) |
@@ -64,6 +65,7 @@ Solutions Of leetcode problems.
 | [0001-two-sum](https://github.com/Utkarshg24/LeetCode/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Utkarshg24/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/Utkarshg24/LeetCode/tree/master/0030-substring-with-concatenation-of-all-words) |
+| [0128-longest-consecutive-sequence](https://github.com/Utkarshg24/LeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/Utkarshg24/LeetCode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Utkarshg24/LeetCode/tree/master/0142-linked-list-cycle-ii) |
 | [0169-majority-element](https://github.com/Utkarshg24/LeetCode/tree/master/0169-majority-element) |
@@ -365,4 +367,8 @@ Solutions Of leetcode problems.
 |  |
 | ------- |
 | [0055-jump-game](https://github.com/Utkarshg24/LeetCode/tree/master/0055-jump-game) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/Utkarshg24/LeetCode/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
