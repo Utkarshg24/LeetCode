@@ -58,6 +58,7 @@ Solutions Of leetcode problems.
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Utkarshg24/LeetCode/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [1920-build-array-from-permutation](https://github.com/Utkarshg24/LeetCode/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/Utkarshg24/LeetCode/tree/master/1929-concatenation-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Utkarshg24/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/Utkarshg24/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
@@ -86,6 +87,7 @@ Solutions Of leetcode problems.
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Utkarshg24/LeetCode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/Utkarshg24/LeetCode/tree/master/1512-number-of-good-pairs) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Utkarshg24/LeetCode/tree/master/1679-max-number-of-k-sum-pairs) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Utkarshg24/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/Utkarshg24/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Prefix Sum
 |  |
@@ -124,6 +126,7 @@ Solutions Of leetcode problems.
 | [0383-ransom-note](https://github.com/Utkarshg24/LeetCode/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Utkarshg24/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 | [1512-number-of-good-pairs](https://github.com/Utkarshg24/LeetCode/tree/master/1512-number-of-good-pairs) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Utkarshg24/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Simulation
 |  |
 | ------- |
@@ -260,6 +263,7 @@ Solutions Of leetcode problems.
 | [0567-permutation-in-string](https://github.com/Utkarshg24/LeetCode/tree/master/0567-permutation-in-string) |
 | [0844-backspace-string-compare](https://github.com/Utkarshg24/LeetCode/tree/master/0844-backspace-string-compare) |
 | [1768-merge-strings-alternately](https://github.com/Utkarshg24/LeetCode/tree/master/1768-merge-strings-alternately) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Utkarshg24/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3894-traffic-signal-color](https://github.com/Utkarshg24/LeetCode/tree/master/3894-traffic-signal-color) |
 ## String Matching
 |  |
