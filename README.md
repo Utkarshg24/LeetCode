@@ -244,6 +244,7 @@ Solutions Of leetcode problems.
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Utkarshg24/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0020-valid-parentheses](https://github.com/Utkarshg24/LeetCode/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Utkarshg24/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/Utkarshg24/LeetCode/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0058-length-of-last-word](https://github.com/Utkarshg24/LeetCode/tree/master/0058-length-of-last-word) |
@@ -340,6 +341,7 @@ Solutions Of leetcode problems.
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/Utkarshg24/LeetCode/tree/master/0020-valid-parentheses) |
 | [0143-reorder-list](https://github.com/Utkarshg24/LeetCode/tree/master/0143-reorder-list) |
 | [0225-implement-stack-using-queues](https://github.com/Utkarshg24/LeetCode/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/Utkarshg24/LeetCode/tree/master/0232-implement-queue-using-stacks) |
@@ -389,4 +391,8 @@ Solutions Of leetcode problems.
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/Utkarshg24/LeetCode/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/Utkarshg24/LeetCode/tree/master/0232-implement-queue-using-stacks) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/Utkarshg24/LeetCode/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
