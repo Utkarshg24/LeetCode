@@ -61,6 +61,7 @@ Solutions Of leetcode problems.
 | [1920-build-array-from-permutation](https://github.com/Utkarshg24/LeetCode/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/Utkarshg24/LeetCode/tree/master/1929-concatenation-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Utkarshg24/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2395-find-subarrays-with-equal-sum](https://github.com/Utkarshg24/LeetCode/tree/master/2395-find-subarrays-with-equal-sum) |
 | [3842-toggle-light-bulbs](https://github.com/Utkarshg24/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
@@ -90,6 +91,7 @@ Solutions Of leetcode problems.
 | [1512-number-of-good-pairs](https://github.com/Utkarshg24/LeetCode/tree/master/1512-number-of-good-pairs) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Utkarshg24/LeetCode/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Utkarshg24/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2395-find-subarrays-with-equal-sum](https://github.com/Utkarshg24/LeetCode/tree/master/2395-find-subarrays-with-equal-sum) |
 | [3842-toggle-light-bulbs](https://github.com/Utkarshg24/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Prefix Sum
 |  |
