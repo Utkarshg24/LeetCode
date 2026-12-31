@@ -376,4 +376,8 @@ Solutions Of leetcode problems.
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Utkarshg24/LeetCode/tree/master/0128-longest-consecutive-sequence) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/Utkarshg24/LeetCode/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
