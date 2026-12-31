@@ -284,6 +284,7 @@ Solutions Of leetcode problems.
 ## Queue
 |  |
 | ------- |
+| [0225-implement-stack-using-queues](https://github.com/Utkarshg24/LeetCode/tree/master/0225-implement-stack-using-queues) |
 | [0387-first-unique-character-in-a-string](https://github.com/Utkarshg24/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Utkarshg24/LeetCode/tree/master/0918-maximum-sum-circular-subarray) |
 ## Interactive
@@ -339,6 +340,7 @@ Solutions Of leetcode problems.
 |  |
 | ------- |
 | [0143-reorder-list](https://github.com/Utkarshg24/LeetCode/tree/master/0143-reorder-list) |
+| [0225-implement-stack-using-queues](https://github.com/Utkarshg24/LeetCode/tree/master/0225-implement-stack-using-queues) |
 | [0234-palindrome-linked-list](https://github.com/Utkarshg24/LeetCode/tree/master/0234-palindrome-linked-list) |
 | [0844-backspace-string-compare](https://github.com/Utkarshg24/LeetCode/tree/master/0844-backspace-string-compare) |
 ## Floyd's Cycle Finding Algorithm
@@ -380,4 +382,8 @@ Solutions Of leetcode problems.
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/Utkarshg24/LeetCode/tree/master/1791-find-center-of-star-graph) |
+## Design
+|  |
+| ------- |
+| [0225-implement-stack-using-queues](https://github.com/Utkarshg24/LeetCode/tree/master/0225-implement-stack-using-queues) |
 <!---LeetCode Topics End-->
