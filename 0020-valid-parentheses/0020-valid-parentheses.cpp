@@ -19,10 +19,6 @@ public:
                 }
             }
         }
-        if (s1.empty()) {
-            return true;
-        } else {
-            return false;
-        }
+        return s1.empty();
     }
 };
