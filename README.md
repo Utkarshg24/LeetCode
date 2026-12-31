@@ -16,6 +16,7 @@ Solutions Of leetcode problems.
 | [0035-search-insert-position](https://github.com/Utkarshg24/LeetCode/tree/master/0035-search-insert-position) |
 | [0053-maximum-subarray](https://github.com/Utkarshg24/LeetCode/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/Utkarshg24/LeetCode/tree/master/0055-jump-game) |
+| [0056-merge-intervals](https://github.com/Utkarshg24/LeetCode/tree/master/0056-merge-intervals) |
 | [0066-plus-one](https://github.com/Utkarshg24/LeetCode/tree/master/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/Utkarshg24/LeetCode/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/Utkarshg24/LeetCode/tree/master/0075-sort-colors) |
@@ -143,6 +144,7 @@ Solutions Of leetcode problems.
 | [0015-3sum](https://github.com/Utkarshg24/LeetCode/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Utkarshg24/LeetCode/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/Utkarshg24/LeetCode/tree/master/0018-4sum) |
+| [0056-merge-intervals](https://github.com/Utkarshg24/LeetCode/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/Utkarshg24/LeetCode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Utkarshg24/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/Utkarshg24/LeetCode/tree/master/0169-majority-element) |
@@ -314,6 +316,7 @@ Solutions Of leetcode problems.
 ## Quicksort
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/Utkarshg24/LeetCode/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/Utkarshg24/LeetCode/tree/master/0075-sort-colors) |
 ## Bubble Sort
 |  |
